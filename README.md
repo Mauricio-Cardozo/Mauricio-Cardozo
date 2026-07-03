@@ -1,19 +1,16 @@
 ## Hi, I'm Mauricio 👋
 
-I build automation tools that eliminate manual data work for
-e-commerce and small businesses.
-Helping e-commerce owners and small teams stop losing hours
-to manual data entry.
+I build automation tools that eliminate manual data work for e-commerce and small businesses.
 
-**What I do:**
-- 🕷️ Web scraping & price monitoring (Playwright, httpx)
-- 📄 Data extraction from PDFs, Excel, and APIs
-- 🔗 AI-powered data enrichment (OpenAI, Gemini)
-- 🗄️ Clean data pipelines → SQLite / Google Sheets / CSV
-- 🔗 [Price & Inventory Scraper →](https://github.com/Mauricio-Cardozo/scrapper-product-prices)
+**Portfolio:**
 
-**Currently building:** my automation portfolio — starting with a
-real-world marketplace scraper that extracts prices, stock and SKUs
-automatically.
+| Product | What it does |
+|---------|-------------|
+| [Competitive Price Monitor & Tracker](https://github.com/Mauricio-Cardozo/scraper-product-prices) | Scrape competitor/marketplace prices → detect changes → get alerts |
+| [Document-to-Sheet Extractor](https://github.com/Mauricio-Cardozo/document-to-sheet-extractor) | Extract & clean data from supplier PDFs, Excel, CSV |
+| [Supplier-to-Store Sync](https://github.com/Mauricio-Cardozo/supplier-to-store-sync) | Convert supplier lists into Shopify/WooCommerce import files |
+| [AI Catalog Enricher](https://github.com/Mauricio-Cardozo/ai-catalog-enricher) | Clean product data + generate missing descriptions (AI or templates) |
+
+**Stack:** Python · Playwright · pandas · OpenAI/Gemini APIs · Docker · GitHub Actions
 
 📫 mauricionair2004@gmail.com
